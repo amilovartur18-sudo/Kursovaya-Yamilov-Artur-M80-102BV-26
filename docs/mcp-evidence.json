@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-03",
+  "purpose": "Проверка публичного репозитория курсового проекта перед публикацией исходных файлов",
+  "tool": "mcp__codex_apps__github_get_repo",
+  "request": {
+    "repository_full_name": "amilovartur18-sudo/Kursovaya-Yamilov-Artur-M80-102BV-26"
+  },
+  "response_excerpt": {
+    "id": "1482269693",
+    "repository_full_name": "amilovartur18-sudo/Kursovaya-Yamilov-Artur-M80-102BV-26",
+    "default_branch": "main",
+    "visibility": "public",
+    "archived": false
+  },
+  "isError": false,
+  "note": "Сохранена выдержка реального ответа инструмента. Снимок интерфейса вызова не приложен."
+}

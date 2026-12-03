@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+<rect width="1200" height="360" rx="24" fill="#193d30"/>
+<circle cx="1090" cy="45" r="220" fill="#28543f"/>
+<circle cx="1130" cy="300" r="170" fill="#35664c"/>
+<text x="64" y="67" fill="#b4d5b9" font-family="Arial,sans-serif" font-size="16" letter-spacing="4">МАИ · КУРСОВОЙ ПРОЕКТ · 2026</text>
+<text x="60" y="159" fill="#fff" font-family="Arial,sans-serif" font-size="72" font-weight="700">ЗачётПлан</text>
+<text x="64" y="214" fill="#d9e8d9" font-family="Arial,sans-serif" font-size="25">Предметы, сроки и подготовка — в одном месте.</text>
+<text x="64" y="300" fill="#b4d5b9" font-family="Arial,sans-serif" font-size="19">Ямилов Артур · М80-102БВ-26</text>
+<rect x="895" y="115" width="220" height="160" rx="18" fill="#f5f9f2"/>
+<text x="918" y="153" fill="#274d37" font-family="Arial,sans-serif" font-size="18" font-weight="700">Твой прогресс</text>
+<text x="918" y="211" fill="#274d37" font-family="Arial,sans-serif" font-size="42" font-weight="700">75%</text>
+<rect x="918" y="235" width="170" height="9" rx="4" fill="#dfebdb"/><rect x="918" y="235" width="128" height="9" rx="4" fill="#78a87b"/>
+</svg>
